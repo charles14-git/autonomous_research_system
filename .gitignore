@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+*.log
+
+# Environment
+.env
+
+# Local runtime data (generated on demand)
+data/
+cache/
+library/
+state/
+cookies.txt
+config.json
+profile.json
+profiles/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

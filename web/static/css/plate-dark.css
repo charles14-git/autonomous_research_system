@@ -1,0 +1,1508 @@
+/* Plate Stage dark theme (default). Light theme uses the base Plate Stage palette in plate-stage.css. */
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0c0c0e;
+  --panel: #151517;
+  --panel2: #1b1b1d;
+  --line: rgba(255, 255, 255, 0.14);
+  --line2: rgba(255, 255, 255, 0.26);
+  --text: #f2f1ef;
+  --muted: #a6a6a9;
+  --text-dim: #919195;
+  --text-strong: #ffffff;
+  --primary: #f2f1ef;
+
+  --success: #d6d6d8;
+  --danger: #ededeb;
+  --warn: #ededeb;
+  --warning: #ededeb;
+  --info: #d6d6d8;
+
+  --success-soft: rgba(255, 255, 255, 0.12);
+  --danger-soft: rgba(255, 255, 255, 0.13);
+  --warn-soft: rgba(255, 255, 255, 0.12);
+  --primary-soft: rgba(255, 255, 255, 0.08);
+  --primary-softer: rgba(255, 255, 255, 0.04);
+  --primary-line: rgba(255, 255, 255, 0.35);
+
+  --surface-1: #151517;
+  --surface-2: #1b1b1d;
+  --surface-3: #202022;
+  --surface-raised: #151517;
+  --hover: rgba(255, 255, 255, 0.055);
+  --hover-strong: rgba(255, 255, 255, 0.1);
+  --hairline: rgba(255, 255, 255, 0.12);
+
+  --scrim: rgba(4, 5, 7, 0.74);
+  --glass-a: rgba(21, 24, 29, 0.95);
+  --glass-b: rgba(15, 17, 21, 0.9);
+  --glass-border: rgba(255, 255, 255, 0.16);
+  --glass-inset: rgba(255, 255, 255, 0.06);
+  --on-primary: #101216;
+
+  --blue: #d6d6d8;
+  --blue-soft: rgba(255, 255, 255, 0.14);
+  --blue-line: rgba(255, 255, 255, 0.32);
+  --accent: #d6d6d8;
+  --accent-soft: rgba(255, 255, 255, 0.13);
+  --accent-line: rgba(255, 255, 255, 0.3);
+
+  --seal: #ededeb;
+  --seal-deep: #d6d6d8;
+  --amber: #ededeb;
+  --plate-ink: #16181a;
+  --plate-paper: #0c0c0e;
+  --plate-line: rgba(255, 255, 255, 0.16);
+  --plate-mute: #9a9a9d;
+  --plate-stage-mute: #919195;
+  --matrix-fg: #f2f1ef;
+  --matrix-strong-fg: #f2f1ef;
+
+  --shadow-1: none;
+  --shadow-2: 0 18px 40px -28px rgba(0, 0, 0, 0.7);
+  --shadow-3: 0 24px 48px -28px rgba(0, 0, 0, 0.75);
+  --shadow-pop: 0 32px 70px -30px rgba(0, 0, 0, 0.85);
+  --ring: 0 0 0 2px #0c0c0e, 0 0 0 4px #d6d6d8;
+  --ring-danger: 0 0 0 2px #0c0c0e, 0 0 0 4px #ededeb;
+}
+
+html[data-theme="dark"] body {
+  background:
+    radial-gradient(900px 520px at 100% 0%, rgba(255, 255, 255, 0.07), transparent 62%),
+    radial-gradient(820px 520px at 0% 100%, rgba(255, 255, 255, 0.025), transparent 58%),
+    var(--bg);
+  color: var(--text);
+}
+
+html[data-theme="dark"] .sheet-wrap {
+  background:
+    radial-gradient(900px 520px at 100% 0%, rgba(255, 255, 255, 0.075), transparent 62%),
+    radial-gradient(760px 480px at 0% 100%, rgba(255, 255, 255, 0.025), transparent 58%),
+    var(--bg);
+}
+
+html[data-theme="dark"] .sheet-cross::before,
+html[data-theme="dark"] .sheet-cross::after {
+  background: rgba(255, 255, 255, 0.5);
+}
+
+html[data-theme="dark"] .stage-panel {
+  background:
+    radial-gradient(600px 480px at 0% 0%, rgba(255, 255, 255, 0.16), transparent 60%),
+    radial-gradient(520px 420px at 100% 100%, rgba(255, 255, 255, 0.09), transparent 56%),
+    #090b0e;
+  border-right: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+html[data-theme="dark"] .stage-tab:not(.active):hover {
+  background: rgba(255, 255, 255, 0.07);
+}
+
+html[data-theme="dark"] .stage-url-input {
+  border-color: rgba(255, 255, 255, 0.34);
+  background: rgba(255, 255, 255, 0.04);
+}
+
+html[data-theme="dark"] .stage-url-input:focus {
+  border-color: var(--seal);
+  background: rgba(255, 255, 255, 0.07);
+}
+
+html[data-theme="dark"] .stage-seal {
+  filter: drop-shadow(0 10px 18px rgba(0, 0, 0, 0.55));
+}
+
+/* home sheet */
+html[data-theme="dark"] .sheet-tokens {
+  color: var(--muted);
+}
+
+html[data-theme="dark"] .sheet-tokens b {
+  color: var(--text);
+}
+
+html[data-theme="dark"] .sheet-actions .btn {
+  border-color: rgba(255, 255, 255, 0.26);
+  background: transparent;
+  color: var(--text);
+}
+
+html[data-theme="dark"] .sheet-actions .btn:hover {
+  border-color: var(--seal);
+  background: rgba(255, 255, 255, 0.07);
+  color: #fff;
+}
+
+html[data-theme="dark"] .sheet-actions .btn-primary {
+  border-color: var(--seal);
+  background: var(--seal);
+  color: var(--ink);
+}
+
+html[data-theme="dark"] .sheet-actions .btn-primary:hover {
+  border-color: #f7f7f5;
+  background: #f7f7f5;
+  color: var(--ink);
+}
+
+html[data-theme="dark"] .plate-metric {
+  border-left-color: var(--line);
+}
+
+html[data-theme="dark"] .plate-metric small,
+html[data-theme="dark"] .plate-metric-value span {
+  color: var(--muted);
+}
+
+html[data-theme="dark"] .plate-metric-value b {
+  color: var(--text);
+}
+
+html[data-theme="dark"] .plate-metric.hot b {
+  color: var(--amber);
+}
+
+html[data-theme="dark"] .plate-tile {
+  border-color: var(--line);
+  color: var(--text);
+}
+
+html[data-theme="dark"] .plate-tile:hover {
+  background: rgba(255, 255, 255, 0.035);
+}
+
+html[data-theme="dark"] .plate-tile-no {
+  color: var(--text);
+}
+
+html[data-theme="dark"] .plate-tile h3 {
+  color: var(--text-strong);
+}
+
+html[data-theme="dark"] .plate-tile p {
+  color: #b3b3b6;
+}
+
+html[data-theme="dark"] .plate-tile-top b {
+  background: rgba(255, 255, 255, 0.14);
+  color: var(--seal);
+}
+
+html[data-theme="dark"] .plate-tile-top b.warn {
+  background: rgba(255, 255, 255, 0.14);
+  color: var(--amber);
+}
+
+html[data-theme="dark"] .plate-tile-foot {
+  border-top-color: rgba(255, 255, 255, 0.12);
+  color: var(--muted);
+}
+
+html[data-theme="dark"] .plate-tile-foot b {
+  color: var(--text);
+}
+
+html[data-theme="dark"] .plate-tile-go {
+  border-color: rgba(255, 255, 255, 0.2);
+  color: var(--text);
+}
+
+html[data-theme="dark"] .plate-tile:hover .plate-tile-go {
+  border-color: var(--seal);
+  background: var(--seal);
+  color: var(--ink);
+}
+
+html[data-theme="dark"] .plate-section-head h2 {
+  color: var(--muted);
+}
+
+html[data-theme="dark"] .plate-section-head a {
+  color: var(--text);
+}
+
+html[data-theme="dark"] .plate-note {
+  border-top-color: var(--line);
+}
+
+html[data-theme="dark"] .plate-note-label {
+  color: var(--muted);
+}
+
+html[data-theme="dark"] .plate-note b {
+  color: var(--text);
+}
+
+html[data-theme="dark"] .plate-note.warn b {
+  color: var(--amber);
+}
+
+html[data-theme="dark"] .plate-note-arrow {
+  color: var(--muted);
+}
+
+html[data-theme="dark"] button.plate-note:hover .plate-note-arrow {
+  color: var(--text);
+}
+
+html[data-theme="dark"] .plate-profile-row {
+  border-top-color: rgba(255, 255, 255, 0.1);
+  color: var(--text);
+}
+
+html[data-theme="dark"] .plate-profile-row b {
+  color: var(--muted);
+}
+
+html[data-theme="dark"] .plate-onboarding,
+html[data-theme="dark"] .plate-onboarding-step {
+  border-color: var(--line);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+html[data-theme="dark"] .plate-onboarding h2,
+html[data-theme="dark"] .plate-onboarding-step b {
+  color: var(--text);
+}
+
+html[data-theme="dark"] .plate-onboarding > p,
+html[data-theme="dark"] .plate-onboarding-step small {
+  color: var(--muted);
+}
+
+html[data-theme="dark"] .plate-onboarding-step span {
+  color: var(--seal-deep);
+}
+
+/* shared typography */
+html[data-theme="dark"] .page-head {
+  border-bottom-color: var(--line);
+}
+
+html[data-theme="dark"] .page-head h1,
+html[data-theme="dark"] .section-title {
+  color: var(--text);
+}
+
+html[data-theme="dark"] .section-title svg,
+html[data-theme="dark"] .eyebrow {
+  color: var(--muted);
+}
+
+/* buttons and inputs */
+html[data-theme="dark"] .btn {
+  border-color: var(--line2);
+  background: transparent;
+  color: var(--text);
+}
+
+html[data-theme="dark"] .btn:hover:not(:disabled) {
+  border-color: var(--seal);
+  background: rgba(255, 255, 255, 0.07);
+  color: #fff;
+}
+
+html[data-theme="dark"] .btn-primary {
+  border-color: var(--seal);
+  background: var(--seal);
+  color: var(--ink);
+}
+
+html[data-theme="dark"] .btn-primary:hover:not(:disabled) {
+  border-color: #f7f7f5;
+  background: #f7f7f5;
+  color: var(--ink);
+  box-shadow: none;
+}
+
+html[data-theme="dark"] .btn-danger {
+  border-color: rgba(255, 255, 255, 0.4);
+  color: var(--danger);
+}
+
+html[data-theme="dark"] .btn-danger:hover:not(:disabled) {
+  border-color: var(--danger);
+  background: var(--danger-soft);
+  color: var(--danger);
+}
+
+html[data-theme="dark"] .input,
+html[data-theme="dark"] .select,
+html[data-theme="dark"] .textarea {
+  border-color: var(--line2);
+  background-color: #171719;
+  color: var(--text);
+}
+
+html[data-theme="dark"] .input::placeholder,
+html[data-theme="dark"] .textarea::placeholder {
+  color: #8a8a8e;
+}
+
+html[data-theme="dark"] .input:hover,
+html[data-theme="dark"] .select:hover,
+html[data-theme="dark"] .textarea:hover {
+  border-color: rgba(255, 255, 255, 0.37);
+}
+
+html[data-theme="dark"] .input:focus,
+html[data-theme="dark"] .select:focus,
+html[data-theme="dark"] .textarea:focus {
+  border-color: var(--seal);
+  background-color: #1d1d20;
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.2);
+}
+
+html[data-theme="dark"] .select {
+  background-color: #171719;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%239aa0a7' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+}
+
+html[data-theme="dark"] .search-wrap > svg,
+html[data-theme="dark"] .form-label {
+  color: var(--muted);
+}
+
+html[data-theme="dark"] .form-hint {
+  color: var(--muted);
+}
+
+html[data-theme="dark"] .divider {
+  background: var(--line);
+}
+
+/* tones */
+html[data-theme="dark"] .tone-success {
+  --tone: #d6d6d8;
+  --tone-soft: rgba(255, 255, 255, 0.12);
+  --tone-line: rgba(255, 255, 255, 0.32);
+  color: var(--tone);
+}
+
+html[data-theme="dark"] .tone-danger,
+html[data-theme="dark"] .tone-error {
+  --tone: #ededeb;
+  --tone-soft: rgba(255, 255, 255, 0.13);
+  --tone-line: rgba(255, 255, 255, 0.34);
+  color: var(--tone);
+}
+
+html[data-theme="dark"] .tone-warn {
+  --tone: #ededeb;
+  --tone-soft: rgba(255, 255, 255, 0.12);
+  --tone-line: rgba(255, 255, 255, 0.32);
+  color: var(--tone);
+}
+
+html[data-theme="dark"] .tone-info,
+html[data-theme="dark"] .tone-accent {
+  --tone: #d6d6d8;
+  --tone-soft: rgba(255, 255, 255, 0.12);
+  --tone-line: rgba(255, 255, 255, 0.3);
+  color: var(--tone);
+}
+
+html[data-theme="dark"] .tone-neutral {
+  --tone: #adadb0;
+  --tone-soft: rgba(255, 255, 255, 0.06);
+  --tone-line: rgba(255, 255, 255, 0.16);
+  color: var(--tone);
+}
+
+html[data-theme="dark"] .badge {
+  color: var(--tone, var(--muted));
+}
+
+html[data-theme="dark"] .meter-bar {
+  background: rgba(255, 255, 255, 0.16);
+}
+
+html[data-theme="dark"] .meter-label {
+  color: var(--muted);
+}
+
+/* surfaces */
+html[data-theme="dark"] .card,
+html[data-theme="dark"] .stat-tile,
+html[data-theme="dark"] .library-toolbar,
+html[data-theme="dark"] .report-hero,
+html[data-theme="dark"] .audit-hero,
+html[data-theme="dark"] .verification-hero,
+html[data-theme="dark"] .thesis-box,
+html[data-theme="dark"] .value-block,
+html[data-theme="dark"] .claim-card,
+html[data-theme="dark"] .idea-card,
+html[data-theme="dark"] .finding-card,
+html[data-theme="dark"] .coverage-card,
+html[data-theme="dark"] .score-item,
+html[data-theme="dark"] .benefit-row,
+html[data-theme="dark"] .quote-card,
+html[data-theme="dark"] .memory-idea-row,
+html[data-theme="dark"] .memory-related-item,
+html[data-theme="dark"] .adoption-block,
+html[data-theme="dark"] .verify-evidence-row,
+html[data-theme="dark"] .verify-source-card,
+html[data-theme="dark"] .inbox-item,
+html[data-theme="dark"] .priority-edit-card,
+html[data-theme="dark"] .model-setting,
+html[data-theme="dark"] .meta-grid > div,
+html[data-theme="dark"] .mini-stats > div,
+html[data-theme="dark"] .unassigned-row,
+html[data-theme="dark"] .checkbox-field,
+html[data-theme="dark"] .job-mini-row,
+html[data-theme="dark"] .advanced,
+html[data-theme="dark"] .empty-state,
+html[data-theme="dark"] .status-pill,
+html[data-theme="dark"] .job-event-list,
+html[data-theme="dark"] .model-table-wrap,
+html[data-theme="dark"] .memory-cluster,
+html[data-theme="dark"] .report-card.card,
+html[data-theme="dark"] .visual-card {
+  border-color: var(--line);
+  background: rgba(255, 255, 255, 0.035);
+  color: var(--text);
+}
+
+html[data-theme="dark"] .stat-tile.is-clickable:hover,
+html[data-theme="dark"] .report-card.card:hover,
+html[data-theme="dark"] .idea-card:hover,
+html[data-theme="dark"] .idea-card:focus-visible,
+html[data-theme="dark"] .memory-related-item:hover,
+html[data-theme="dark"] .job-mini-row:hover,
+html[data-theme="dark"] .featured-idea:hover,
+html[data-theme="dark"] .recent-row:hover,
+html[data-theme="dark"] .ops-item:hover {
+  border-color: var(--line2);
+  background: rgba(255, 255, 255, 0.065);
+}
+
+/* text in sheet components */
+html[data-theme="dark"] .stat-label,
+html[data-theme="dark"] .stat-hint,
+html[data-theme="dark"] .section-sub,
+html[data-theme="dark"] .recent-meta,
+html[data-theme="dark"] .featured-type,
+html[data-theme="dark"] .featured-idea p,
+html[data-theme="dark"] .featured-foot,
+html[data-theme="dark"] .featured-go,
+html[data-theme="dark"] .report-date,
+html[data-theme="dark"] .report-card-meta,
+html[data-theme="dark"] .report-card-summary,
+html[data-theme="dark"] .report-card-stats,
+html[data-theme="dark"] .priority-desc,
+html[data-theme="dark"] .priority-preview-row,
+html[data-theme="dark"] .legend-row,
+html[data-theme="dark"] .donut-center span,
+html[data-theme="dark"] .type-strip-label,
+html[data-theme="dark"] .system-label,
+html[data-theme="dark"] .system-models,
+html[data-theme="dark"] .stat-icon,
+html[data-theme="dark"] .empty-state p,
+html[data-theme="dark"] .loading-block,
+html[data-theme="dark"] .report-crumbs,
+html[data-theme="dark"] .crumb-link,
+html[data-theme="dark"] .report-meta,
+html[data-theme="dark"] .thesis-label,
+html[data-theme="dark"] .value-caption,
+html[data-theme="dark"] .snapshot-row,
+html[data-theme="dark"] .audit-mini-line,
+html[data-theme="dark"] .audit-mini-verdict,
+html[data-theme="dark"] .claim-num,
+html[data-theme="dark"] .claim-card p,
+html[data-theme="dark"] .idea-summary,
+html[data-theme="dark"] .featured-idea .featured-report {
+  color: var(--muted);
+}
+
+html[data-theme="dark"] .stat-value,
+html[data-theme="dark"] .stat-tile,
+html[data-theme="dark"] .recent-row h3,
+html[data-theme="dark"] .recent-arrow,
+html[data-theme="dark"] .recent-row:hover .recent-arrow,
+html[data-theme="dark"] .donut-center strong,
+html[data-theme="dark"] .legend-count,
+html[data-theme="dark"] .featured-idea h3,
+html[data-theme="dark"] .systen-models,
+html[data-theme="dark"] .priority-name,
+html[data-theme="dark"] .empty-state h3,
+html[data-theme="dark"] .empty-icon,
+html[data-theme="dark"] .report-card-title,
+html[data-theme="dark"] .report-card-stats strong,
+html[data-theme="dark"] .report-open,
+html[data-theme="dark"] .report-hero h1,
+html[data-theme="dark"] .claim-card h4,
+html[data-theme="dark"] .idea-title,
+html[data-theme="dark"] .idea-open,
+html[data-theme="dark"] .idea-id,
+html[data-theme="dark"] .idea-memory-link,
+html[data-theme="dark"] .coverage-card h4,
+html[data-theme="dark"] .mini-stats strong,
+html[data-theme="dark"] .audit-hero-text h2,
+html[data-theme="dark"] .audit-card-title,
+html[data-theme="dark"] .finding-card h4,
+html[data-theme="dark"] .finding-counts strong,
+html[data-theme="dark"] .ring-center strong,
+html[data-theme="dark"] .meta-grid strong,
+html[data-theme="dark"] .meta-grid code,
+html[data-theme="dark"] .folder-line code,
+html[data-theme="dark"] .data-table code,
+html[data-theme="dark"] .form-head h2,
+html[data-theme="dark"] .pipeline-step strong,
+html[data-theme="dark"] .job-title h3,
+html[data-theme="dark"] .job-progress-top,
+html[data-theme="dark"] .job-result-main strong,
+html[data-theme="dark"] .job-mini-main strong,
+html[data-theme="dark"] .priority-preview-card h3,
+html[data-theme="dark"] .model-setting-title strong,
+html[data-theme="dark"] .env-note strong,
+html[data-theme="dark"] .catalog-cta-text svg,
+html[data-theme="dark"] .model-id code {
+  color: var(--text);
+}
+
+/* body copy that was hard-coded for the light sheet */
+html[data-theme="dark"] .paragraphs p,
+html[data-theme="dark"] .executive-summary p,
+html[data-theme="dark"] .report-thesis p,
+html[data-theme="dark"] .thesis-box p,
+html[data-theme="dark"] .drawer-summary,
+html[data-theme="dark"] .detail-section p,
+html[data-theme="dark"] .quote-card p,
+html[data-theme="dark"] .audit-verdict p,
+html[data-theme="dark"] .verify-summary,
+html[data-theme="dark"] .verify-evidence-row p,
+html[data-theme="dark"] .adoption-summary,
+html[data-theme="dark"] .transcript-row p,
+html[data-theme="dark"] .visual-text,
+html[data-theme="dark"] .brief-pre {
+  color: #d6d6d8;
+}
+
+html[data-theme="dark"] .report-card-ideas .mini-idea,
+html[data-theme="dark"] .idea-foot,
+html[data-theme="dark"] .idea-evidence,
+html[data-theme="dark"] .signal-label,
+html[data-theme="dark"] .benefit-mini-label,
+html[data-theme="dark"] .claim-card p,
+html[data-theme="dark"] .coverage-time,
+html[data-theme="dark"] .coverage-raw,
+html[data-theme="dark"] .coverage-note,
+html[data-theme="dark"] .meta-grid span,
+html[data-theme="dark"] .mini-stats span,
+html[data-theme="dark"] .what,
+html[data-theme="dark"] .audit-card-meta,
+html[data-theme="dark"] .audit-cost,
+html[data-theme="dark"] .finding-counts span,
+html[data-theme="dark"] .ring-center span,
+html[data-theme="dark"] .coverage-card p,
+html[data-theme="dark"] .data-table th,
+html[data-theme="dark"] .data-table td,
+html[data-theme="dark"] .usage-total,
+html[data-theme="dark"] .form-head p,
+html[data-theme="dark"] .form-hint,
+html[data-theme="dark"] .advanced summary,
+html[data-theme="dark"] .job-meta,
+html[data-theme="dark"] .job-progress-sub,
+html[data-theme="dark"] .job-result-main span,
+html[data-theme="dark"] .job-mini-main span,
+html[data-theme="dark"] .model-setting-title span,
+html[data-theme="dark"] .catalog-cta-text,
+html[data-theme="dark"] .env-note,
+html[data-theme="dark"] .matrix-caption,
+html[data-theme="dark"] .memory-score,
+html[data-theme="dark"] .memory-idea-summary,
+html[data-theme="dark"] .memory-report,
+html[data-theme="dark"] .memory-related-text span,
+html[data-theme="dark"] .adoption-date,
+html[data-theme="dark"] .verify-why,
+html[data-theme="dark"] .verify-source-ref,
+html[data-theme="dark"] .verify-source-meta,
+html[data-theme="dark"] .verify-card-foot,
+html[data-theme="dark"] .verify-foot-label,
+html[data-theme="dark"] .verify-card-foot code,
+html[data-theme="dark"] .verify-pending-text,
+html[data-theme="dark"] .inbox-item-date,
+html[data-theme="dark"] .inbox-progress-text,
+html[data-theme="dark"] .inbox-url,
+html[data-theme="dark"] .visual-chapter,
+html[data-theme="dark"] .visual-description,
+html[data-theme="dark"] .visual-points {
+  color: var(--muted);
+}
+
+/* inputs, selects and controls in sheet */
+html[data-theme="dark"] .filter-chip {
+  border-color: var(--line);
+  background: transparent;
+  color: var(--muted);
+}
+
+html[data-theme="dark"] .filter-chip:hover {
+  border-color: var(--line2);
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--text);
+}
+
+html[data-theme="dark"] .filter-chip.is-active {
+  border-color: var(--seal);
+  background: var(--seal);
+  color: var(--ink);
+}
+
+html[data-theme="dark"] .result-count,
+html[data-theme="dark"] .filter-label {
+  color: var(--muted);
+}
+
+html[data-theme="dark"] .example-chip {
+  border-color: var(--line);
+  background: transparent;
+  color: var(--muted);
+}
+
+html[data-theme="dark"] .example-chip:hover {
+  border-color: var(--line2);
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--text);
+}
+
+html[data-theme="dark"] .example-chip.is-active,
+html[data-theme="dark"] .triage-btn.is-active {
+  border-color: var(--seal);
+  background: rgba(255, 255, 255, 0.12);
+  color: var(--text);
+}
+
+html[data-theme="dark"] .triage-btn,
+html[data-theme="dark"] .subnav-btn,
+html[data-theme="dark"] .quote-time {
+  color: var(--muted);
+}
+
+html[data-theme="dark"] .quote-time {
+  background: rgba(255, 255, 255, 0.14);
+  color: var(--seal);
+}
+
+html[data-theme="dark"] .example-chip.is-active,
+html[data-theme="dark"] .triage-btn.is-active {
+  color: var(--text);
+}
+
+html[data-theme="dark"] .pipeline-num,
+html[data-theme="dark"] .verify-source-num {
+  border-color: var(--line);
+  color: var(--muted);
+}
+
+html[data-theme="dark"] .pipeline-icon {
+  border-color: var(--line);
+  background: rgba(255, 255, 255, 0.035);
+  color: var(--muted);
+}
+
+html[data-theme="dark"] .job-mini-icon,
+html[data-theme="dark"] .job-icon,
+html[data-theme="dark"] .job-dock-icon {
+  background: var(--tone-soft, rgba(255, 255, 255, 0.05));
+  color: var(--tone, var(--muted));
+}
+
+html[data-theme="dark"] .progress-track {
+  background: rgba(255, 255, 255, 0.13);
+}
+
+html[data-theme="dark"] .progress-fill {
+  background: var(--seal);
+}
+
+html[data-theme="dark"] .progress-fill.is-running {
+  background: #d6d6d8;
+}
+
+html[data-theme="dark"] .stack-bar,
+html[data-theme="dark"] .stack-empty,
+html[data-theme="dark"] .legend-track,
+html[data-theme="dark"] .priority-track {
+  background: rgba(255, 255, 255, 0.13);
+}
+
+html[data-theme="dark"] .priority-fill {
+  background: var(--seal);
+}
+
+html[data-theme="dark"] .type-strip,
+html[data-theme="dark"] .system-strip {
+  border-top-color: var(--line);
+}
+
+/* report */
+html[data-theme="dark"] .report-hero,
+html[data-theme="dark"] .audit-hero,
+html[data-theme="dark"] .verification-hero {
+  background: rgba(255, 255, 255, 0.035);
+}
+
+html[data-theme="dark"] .report-hero h1 {
+  color: var(--text);
+}
+
+html[data-theme="dark"] .thesis-box {
+  border-color: var(--line);
+  background: rgba(255, 255, 255, 0.025);
+}
+
+html[data-theme="dark"] .thesis-box > svg {
+  color: var(--muted);
+}
+
+html[data-theme="dark"] .subnav {
+  border-color: var(--line);
+  background: rgba(15, 18, 22, 0.93);
+}
+
+html[data-theme="dark"] .subnav-btn {
+  border-right-color: var(--line);
+  color: var(--muted);
+}
+
+html[data-theme="dark"] .subnav-btn:hover {
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--text);
+}
+
+html[data-theme="dark"] .subnav-btn.is-active {
+  background: var(--seal);
+  color: var(--ink);
+}
+
+html[data-theme="dark"] .subnav-count {
+  background: rgba(255, 255, 255, 0.09);
+  color: var(--text);
+}
+
+html[data-theme="dark"] .subnav-btn.is-active .subnav-count {
+  background: rgba(22, 24, 26, 0.14);
+  color: var(--ink);
+}
+
+html[data-theme="dark"] .warning-row {
+  border-color: rgba(255, 255, 255, 0.32);
+  background: rgba(255, 255, 255, 0.1);
+  color: #e6e6e4;
+}
+
+html[data-theme="dark"] .next-step-box,
+html[data-theme="dark"] .recommendation-box {
+  border-color: rgba(255, 255, 255, 0.3);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+html[data-theme="dark"] .next-step-box > svg,
+html[data-theme="dark"] .recommendation-box > svg {
+  color: #d6d6d8;
+}
+
+html[data-theme="dark"] .next-step-box p,
+html[data-theme="dark"] .recommendation-box p {
+  color: #e6e6e4;
+}
+
+html[data-theme="dark"] .quote-time:hover {
+  background: rgba(255, 255, 255, 0.22);
+}
+
+html[data-theme="dark"] .coverage-timeline {
+  border-color: var(--line);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+html[data-theme="dark"] .timeline-seg.is-dense {
+  background: #bdbdbf;
+  color: #101216;
+}
+
+html[data-theme="dark"] .timeline-seg.is-medium {
+  background: rgba(255, 255, 255, 0.5);
+  color: #101216;
+}
+
+html[data-theme="dark"] .timeline-seg.is-light {
+  background: rgba(255, 255, 255, 0.2);
+  color: var(--text);
+}
+
+html[data-theme="dark"] .timeline-seg.is-empty {
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--muted);
+}
+
+html[data-theme="dark"] .legend-swatch.is-dense {
+  background: #bdbdbf;
+}
+
+html[data-theme="dark"] .legend-swatch.is-medium {
+  background: rgba(255, 255, 255, 0.5);
+}
+
+html[data-theme="dark"] .legend-swatch.is-light {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+html[data-theme="dark"] .legend-swatch.is-empty {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+html[data-theme="dark"] .success-note {
+  border-color: rgba(255, 255, 255, 0.3);
+  background: rgba(255, 255, 255, 0.1);
+  color: #e6e6e4;
+}
+
+html[data-theme="dark"] .quote-check {
+  border-color: var(--tone-line, var(--line));
+  background: var(--tone-soft, transparent);
+  color: var(--tone, var(--text));
+}
+
+html[data-theme="dark"] .quote-check span {
+  color: var(--muted);
+}
+
+html[data-theme="dark"] .transcript-toolbar {
+  border-color: var(--line);
+  background: rgba(15, 18, 22, 0.93);
+}
+
+html[data-theme="dark"] .transcript-head {
+  border-bottom-color: var(--line);
+  background: rgba(255, 255, 255, 0.035);
+  color: var(--muted);
+}
+
+html[data-theme="dark"] .transcript-row:hover {
+  background: rgba(255, 255, 255, 0.045);
+}
+
+html[data-theme="dark"] .ts-link {
+  color: var(--seal-deep);
+}
+
+html[data-theme="dark"] .data-table th {
+  border-bottom-color: var(--line);
+}
+
+html[data-theme="dark"] .data-table td {
+  border-bottom-color: rgba(255, 255, 255, 0.08);
+}
+
+/* ideas and audit */
+html[data-theme="dark"] .idea-id {
+  border-color: var(--line);
+  background: transparent;
+  color: var(--muted);
+}
+
+html[data-theme="dark"] .idea-card.status-adopted {
+  border-color: rgba(255, 255, 255, 0.34);
+}
+
+html[data-theme="dark"] .idea-benefits {
+  border-color: var(--line);
+  background: rgba(255, 255, 255, 0.025);
+}
+
+html[data-theme="dark"] .finding-card .quote-card {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+html[data-theme="dark"] .audit-pending-note {
+  border-color: var(--line2);
+  background: rgba(255, 255, 255, 0.025);
+  color: var(--muted);
+}
+
+/* overlays */
+html[data-theme="dark"] .modal,
+html[data-theme="dark"] .drawer {
+  border-color: rgba(255, 255, 255, 0.22);
+  background: #151517;
+  color: var(--text);
+}
+
+html[data-theme="dark"] .modal-head,
+html[data-theme="dark"] .drawer-head {
+  border-bottom-color: var(--line);
+}
+
+html[data-theme="dark"] .modal-head h2,
+html[data-theme="dark"] .drawer-head h2 {
+  color: var(--text);
+}
+
+html[data-theme="dark"] .modal-foot,
+html[data-theme="dark"] .drawer-foot {
+  border-top-color: var(--line);
+  background: rgba(255, 255, 255, 0.025);
+}
+
+html[data-theme="dark"] .confirm-body p {
+  color: var(--muted);
+}
+
+html[data-theme="dark"] .detail-section h3,
+html[data-theme="dark"] .detail-empty,
+html[data-theme="dark"] .detail-list,
+html[data-theme="dark"] .rationale,
+html[data-theme="dark"] .benefit-head > span {
+  color: var(--muted);
+}
+
+html[data-theme="dark"] .score-label,
+html[data-theme="dark"] .benefit-mini-label {
+  color: var(--muted);
+}
+
+html[data-theme="dark"] .benefit-head strong {
+  color: var(--text);
+}
+
+html[data-theme="dark"] .score-item,
+html[data-theme="dark"] .benefit-row {
+  background: rgba(255, 255, 255, 0.03);
+  border-color: var(--line);
+}
+
+/* analyze */
+html[data-theme="dark"] .advanced {
+  background: rgba(255, 255, 255, 0.025);
+}
+
+html[data-theme="dark"] .advanced[open] summary {
+  border-bottom-color: var(--line);
+  color: var(--text);
+}
+
+html[data-theme="dark"] .job-result {
+  border-color: rgba(255, 255, 255, 0.3);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+html[data-theme="dark"] .job-result.is-error {
+  border-color: rgba(255, 255, 255, 0.34);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+html[data-theme="dark"] .job-event.tone-success {
+  color: #e6e6e4;
+}
+
+html[data-theme="dark"] .job-event.tone-error {
+  color: #f2f1ef;
+}
+
+html[data-theme="dark"] .job-event.tone-warn {
+  color: #e6e6e4;
+}
+
+/* profile and settings remain readable with the shared surfaces above */
+html[data-theme="dark"] .priority-handle {
+  border-color: var(--line);
+  color: var(--muted);
+}
+
+html[data-theme="dark"] .profile-form .card,
+html[data-theme="dark"] .settings-main .card,
+html[data-theme="dark"] .settings-side .card {
+  background: rgba(255, 255, 255, 0.035);
+}
+
+/* memory */
+html[data-theme="dark"] .connection-matrix tbody th {
+  color: var(--text);
+}
+
+html[data-theme="dark"] .connection-matrix .matrix-cell {
+  background: rgba(255, 255, 255, 0.055);
+  color: var(--muted);
+}
+
+html[data-theme="dark"] .connection-matrix .matrix-self {
+  background: rgba(255, 255, 255, 0.085);
+  color: var(--muted);
+}
+
+html[data-theme="dark"] .keyword-chip {
+  border-color: rgba(255, 255, 255, 0.28);
+  background: rgba(255, 255, 255, 0.12);
+  color: #d6d6d8;
+}
+
+html[data-theme="dark"] .memory-cluster-title,
+html[data-theme="dark"] .memory-idea-row h4,
+html[data-theme="dark"] .memory-related-text strong {
+  color: var(--text);
+}
+
+html[data-theme="dark"] .triage-select {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+html[data-theme="dark"] .triage-select.mini-status-adopted {
+  border-color: rgba(255, 255, 255, 0.34);
+  color: #e6e6e4;
+}
+
+html[data-theme="dark"] .triage-select.mini-status-in_review {
+  border-color: rgba(255, 255, 255, 0.34);
+  color: #e6e6e4;
+}
+
+html[data-theme="dark"] .triage-select.mini-status-discarded {
+  border-color: rgba(255, 255, 255, 0.34);
+  color: #f2f1ef;
+}
+
+html[data-theme="dark"] .brief-details summary,
+html[data-theme="dark"] .memory-open {
+  color: var(--seal-deep);
+}
+
+/* verification, inbox, visual */
+html[data-theme="dark"] .verify-card.is-verified {
+  border-color: var(--line2);
+}
+
+html[data-theme="dark"] .verify-claim,
+html[data-theme="dark"] .verify-source-title,
+html[data-theme="dark"] .custom-claim-form .form-head h3 {
+  color: var(--text);
+}
+
+html[data-theme="dark"] .verify-evidence-row p,
+html[data-theme="dark"] .verify-summary {
+  color: #d6d6d8;
+}
+
+html[data-theme="dark"] .verify-source-title svg,
+html[data-theme="dark"] .verify-abstract summary,
+html[data-theme="dark"] .verify-abstract p {
+  color: var(--muted);
+}
+
+html[data-theme="dark"] .verify-abstract p {
+  border-left-color: var(--line);
+}
+
+html[data-theme="dark"] .verify-card-foot {
+  border-top-color: var(--line);
+}
+
+html[data-theme="dark"] .inbox-item.status-running {
+  border-color: rgba(255, 255, 255, 0.32);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+html[data-theme="dark"] .inbox-item.status-done {
+  border-color: rgba(255, 255, 255, 0.26);
+}
+
+html[data-theme="dark"] .inbox-item.status-error {
+  border-color: rgba(255, 255, 255, 0.34);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+html[data-theme="dark"] .inbox-item-title {
+  color: var(--text);
+}
+
+html[data-theme="dark"] .inbox-error {
+  color: #f2f1ef;
+}
+
+html[data-theme="dark"] .inbox-retry-note,
+html[data-theme="dark"] .visual-warning,
+html[data-theme="dark"] .visual-uncertain {
+  color: #e6e6e4;
+}
+
+html[data-theme="dark"] .checkbox-field strong {
+  color: var(--text);
+}
+
+html[data-theme="dark"] .checkbox-field small {
+  color: var(--muted);
+}
+
+html[data-theme="dark"] .checkbox-field input {
+  accent-color: var(--seal);
+}
+
+html[data-theme="dark"] .visual-body h4 {
+  color: var(--text);
+}
+
+html[data-theme="dark"] .visual-image-link {
+  background: #07090b;
+}
+
+html[data-theme="dark"] .visual-time {
+  background: rgba(10, 12, 15, 0.86);
+  color: #f5f5f3;
+}
+
+html[data-theme="dark"] .visual-card.is-error {
+  border-color: rgba(255, 255, 255, 0.34);
+}
+
+html[data-theme="dark"] .visual-text {
+  background: rgba(255, 255, 255, 0.03);
+  color: #d6d6d8;
+}
+
+/* toasts and job dock */
+html[data-theme="dark"] .toast {
+  border-color: rgba(255, 255, 255, 0.2);
+  background: #1d1d20;
+  color: var(--text);
+}
+
+html[data-theme="dark"] .toast > svg {
+  color: var(--seal);
+}
+
+html[data-theme="dark"] .toast-close {
+  color: var(--muted);
+}
+
+html[data-theme="dark"] .job-dock-card {
+  border-color: rgba(255, 255, 255, 0.22);
+  background: #151517;
+  color: var(--text);
+}
+
+html[data-theme="dark"] .job-dock-head {
+  border-bottom-color: var(--line);
+}
+
+html[data-theme="dark"] .job-dock-title strong,
+html[data-theme="dark"] .job-dock-message {
+  color: var(--text);
+}
+
+html[data-theme="dark"] .job-dock-title span,
+html[data-theme="dark"] .job-dock-meta,
+html[data-theme="dark"] .job-dock-toggle,
+html[data-theme="dark"] .dock-result {
+  color: var(--muted);
+}
+
+html[data-theme="dark"] .job-dock-toggle:hover {
+  color: var(--text);
+}
+
+html[data-theme="dark"] .job-dock-events {
+  border-color: var(--line);
+  background: rgba(255, 255, 255, 0.035);
+}
+
+html[data-theme="dark"] .job-dock-events .job-event {
+  color: var(--muted);
+}
+
+html[data-theme="dark"] .ops-item {
+  border-color: var(--line);
+  background: rgba(255, 255, 255, 0.035);
+}
+
+html[data-theme="dark"] .ops-text strong {
+  color: var(--text);
+}
+
+html[data-theme="dark"] .empty-icon {
+  border-color: var(--line);
+  background: rgba(255, 255, 255, 0.035);
+  color: var(--text);
+}
+
+html[data-theme="dark"] .spinner {
+  border-color: rgba(255, 255, 255, 0.18);
+  border-top-color: var(--seal);
+}
+
+/* final specificity guard for grouped text selectors */
+html[data-theme="dark"] .stat-tile {
+  color: var(--text);
+}
+
+html[data-theme="dark"] .system-models {
+  color: var(--muted);
+}
+
+html[data-theme="dark"] .report-card .mini-idea {
+  color: var(--text);
+}
+
+html[data-theme="dark"] .report-card-stats strong {
+  color: var(--text);
+}
+
+
+/* Carbon Stage dark calibration */
+html[data-theme="dark"] body,
+html[data-theme="dark"] .sheet-wrap {
+  background:
+    radial-gradient(800px 480px at 100% 0%, rgba(255, 255, 255, 0.035), transparent 62%),
+    #0c0c0e;
+}
+
+html[data-theme="dark"] .stage-panel {
+  border-right: 1px solid rgba(255, 255, 255, 0.2);
+  background:
+    radial-gradient(620px 480px at 0% 0%, rgba(255, 255, 255, 0.11), transparent 58%),
+    linear-gradient(160deg, #313134 0%, #242427 46%, #18181a 100%);
+}
+
+html[data-theme="dark"] .stage-tab.active .stage-tab-meta {
+  color: #414144;
+}
+
+html[data-theme="dark"] .plate-tile-top b {
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--muted);
+}
+
+html[data-theme="dark"] .plate-tile-top b.warn {
+  border-color: var(--seal);
+  background: var(--seal);
+  color: var(--ink);
+}
+
+html[data-theme="dark"] .plate-metric.hot b,
+html[data-theme="dark"] .plate-note.warn b {
+  color: var(--text);
+}
+
+html[data-theme="dark"] .stage-plate-top b {
+  border-color: rgba(255, 255, 255, 0.24);
+  background: transparent;
+  color: #d6d6d8;
+}
+
+html[data-theme="dark"] .stage-plate-top b.warn {
+  border-color: var(--seal);
+  background: var(--seal);
+  color: var(--ink);
+}
+
+
+/* ---------------------------------------------------------------------- color restoration (dark theme, graphite stage only) */
+html[data-theme="dark"] {
+  --success: #8bd0b7;
+  --danger: #e99688;
+  --warn: #e3a978;
+  --warning: #e3a978;
+  --info: #b9bcf5;
+  --success-soft: rgba(139, 208, 183, 0.12);
+  --danger-soft: rgba(233, 150, 136, 0.13);
+  --warn-soft: rgba(227, 169, 120, 0.12);
+  --blue: #b4b7f2;
+  --blue-soft: rgba(180, 183, 242, 0.14);
+  --blue-line: rgba(180, 183, 242, 0.32);
+  --accent: #c5c8f4;
+  --accent-soft: rgba(197, 200, 244, 0.13);
+  --accent-line: rgba(197, 200, 244, 0.3);
+  --seal: #dcddf3;
+  --seal-deep: #c2c5f7;
+  --amber: #e3a978;
+  --plate-paper: #111419;
+  --matrix-fg: #f2f1ef;
+  --matrix-strong-fg: #f2f1ef;
+  --matrix-rgb: 126, 131, 216;
+}
+
+html[data-theme="dark"] body,
+html[data-theme="dark"] .sheet-wrap {
+  background:
+    radial-gradient(900px 520px at 100% 0%, rgba(220, 221, 243, 0.075), transparent 62%),
+    radial-gradient(760px 480px at 0% 100%, rgba(120, 150, 130, 0.045), transparent 58%),
+    #0c0c0e;
+}
+
+html[data-theme="dark"] .stage-tab.active .stage-tab-meta {
+  color: #4a4d66;
+}
+
+html[data-theme="dark"] .stage-plate-top b {
+  border-color: rgba(220, 221, 243, 0.28);
+  background: rgba(220, 221, 243, 0.12);
+  color: #dcddf3;
+}
+
+html[data-theme="dark"] .stage-plate-top b.warn {
+  border-color: rgba(216, 167, 119, 0.35);
+  background: rgba(216, 167, 119, 0.14);
+  color: #d8a777;
+}
+
+html[data-theme="dark"] .plate-tile-top b {
+  border: 1px solid rgba(220, 221, 243, 0.18);
+  background: rgba(220, 221, 243, 0.14);
+  color: #dcddf3;
+}
+
+html[data-theme="dark"] .plate-tile-top b.warn {
+  border-color: rgba(227, 169, 120, 0.28);
+  background: rgba(227, 169, 120, 0.14);
+  color: #e3a978;
+}
+
+html[data-theme="dark"] .plate-metric.hot b,
+html[data-theme="dark"] .plate-note.warn b {
+  color: var(--amber);
+}
+
+html[data-theme="dark"] .tone-success {
+  --tone: #8bd0b7;
+  --tone-soft: rgba(139, 208, 183, 0.12);
+  --tone-line: rgba(139, 208, 183, 0.32);
+  color: var(--tone);
+}
+
+html[data-theme="dark"] .tone-danger,
+html[data-theme="dark"] .tone-error {
+  --tone: #e99688;
+  --tone-soft: rgba(233, 150, 136, 0.13);
+  --tone-line: rgba(233, 150, 136, 0.34);
+  color: var(--tone);
+}
+
+html[data-theme="dark"] .tone-warn {
+  --tone: #e3a978;
+  --tone-soft: rgba(227, 169, 120, 0.12);
+  --tone-line: rgba(227, 169, 120, 0.32);
+  color: var(--tone);
+}
+
+html[data-theme="dark"] .tone-info,
+html[data-theme="dark"] .tone-accent {
+  --tone: #b9bcf5;
+  --tone-soft: rgba(185, 188, 245, 0.12);
+  --tone-line: rgba(185, 188, 245, 0.3);
+  color: var(--tone);
+}
+
+html[data-theme="dark"] .tone-neutral {
+  --tone: #a8adb4;
+  --tone-soft: rgba(255, 255, 255, 0.06);
+  --tone-line: rgba(255, 255, 255, 0.16);
+  color: var(--tone);
+}
+
+html[data-theme="dark"] .quote-time {
+  background: rgba(220, 221, 243, 0.14);
+  color: #dcddf3;
+}
+
+html[data-theme="dark"] .quote-time:hover {
+  background: rgba(220, 221, 243, 0.22);
+}
+
+html[data-theme="dark"] .warning-row {
+  border-color: rgba(227, 169, 120, 0.32);
+  background: rgba(227, 169, 120, 0.1);
+  color: #e9c49c;
+}
+
+html[data-theme="dark"] .next-step-box,
+html[data-theme="dark"] .recommendation-box {
+  border-color: rgba(185, 188, 245, 0.3);
+  background: rgba(185, 188, 245, 0.1);
+}
+
+html[data-theme="dark"] .next-step-box > svg,
+html[data-theme="dark"] .recommendation-box > svg {
+  color: #c5c8f4;
+}
+
+html[data-theme="dark"] .next-step-box p,
+html[data-theme="dark"] .recommendation-box p {
+  color: #e3e4f7;
+}
+
+html[data-theme="dark"] .success-note {
+  border-color: rgba(139, 208, 183, 0.3);
+  background: rgba(139, 208, 183, 0.1);
+  color: #a7e0cb;
+}
+
+html[data-theme="dark"] .timeline-seg.is-dense { background: #7e83d8; color: #101216; }
+html[data-theme="dark"] .timeline-seg.is-medium { background: rgba(185, 188, 245, 0.5); color: #101216; }
+html[data-theme="dark"] .timeline-seg.is-light { background: rgba(185, 188, 245, 0.2); color: var(--text); }
+html[data-theme="dark"] .legend-swatch.is-dense { background: #7e83d8; }
+html[data-theme="dark"] .legend-swatch.is-medium { background: rgba(185, 188, 245, 0.5); }
+html[data-theme="dark"] .legend-swatch.is-light { background: rgba(185, 188, 245, 0.2); }
+
+html[data-theme="dark"] .keyword-chip {
+  border-color: rgba(185, 188, 245, 0.28);
+  background: rgba(185, 188, 245, 0.12);
+  color: #d3d5fa;
+}
+
+html[data-theme="dark"] .triage-select.mini-status-adopted {
+  border-color: rgba(139, 208, 183, 0.34);
+  color: #a7e0cb;
+}
+
+html[data-theme="dark"] .triage-select.mini-status-in_review {
+  border-color: rgba(227, 169, 120, 0.34);
+  color: #e9c49c;
+}
+
+html[data-theme="dark"] .triage-select.mini-status-discarded {
+  border-color: rgba(233, 150, 136, 0.34);
+  color: #eeaaa0;
+}
+
+html[data-theme="dark"] .inbox-item.status-running {
+  border-color: rgba(185, 188, 245, 0.32);
+  background: rgba(185, 188, 245, 0.08);
+}
+
+html[data-theme="dark"] .inbox-item.status-done {
+  border-color: rgba(139, 208, 183, 0.26);
+}
+
+html[data-theme="dark"] .inbox-item.status-error {
+  border-color: rgba(233, 150, 136, 0.34);
+  background: rgba(233, 150, 136, 0.08);
+}
+
+html[data-theme="dark"] .inbox-error { color: #eeaaa0; }
+
+html[data-theme="dark"] .inbox-retry-note,
+html[data-theme="dark"] .visual-warning,
+html[data-theme="dark"] .visual-uncertain { color: #e9c49c; }
+
+html[data-theme="dark"] .job-result {
+  border-color: rgba(139, 208, 183, 0.3);
+  background: rgba(139, 208, 183, 0.1);
+}
+
+html[data-theme="dark"] .job-result.is-error {
+  border-color: rgba(233, 150, 136, 0.34);
+  background: rgba(233, 150, 136, 0.1);
+}
+
+html[data-theme="dark"] .job-event.tone-success { color: #a7e0cb; }
+html[data-theme="dark"] .job-event.tone-error { color: #eeaaa0; }
+html[data-theme="dark"] .job-event.tone-warn { color: #e9c49c; }
+
+html[data-theme="dark"] .brief-details summary,
+html[data-theme="dark"] .memory-open {
+  color: var(--seal-deep);
+}
